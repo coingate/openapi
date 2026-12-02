@@ -12160,6 +12160,30 @@
               }
             }
           },
+          "403": {
+            "description": "403 - returned when the business is not verified or is suspended",
+            "content": {
+              "application/json": {
+                "examples": {
+                  "Result": {
+                    "value": "{\n  \"errors\": [\n    \"Business verification pending. Please ask an Account Owner or Administrator to complete the business verification to enable access.\"\n  ]\n}"
+                  }
+                },
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "errors": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "example": "Business verification pending. Please ask an Account Owner or Administrator to complete the business verification to enable access."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
           "422": {
             "description": "422",
             "content": {
@@ -12445,6 +12469,30 @@
                           "type": "string",
                           "example": "BTC"
                         }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "403 - returned when the business is not verified or is suspended",
+            "content": {
+              "application/json": {
+                "examples": {
+                  "Result": {
+                    "value": "{\n  \"errors\": [\n    \"Business verification pending. Please ask an Account Owner or Administrator to complete the business verification to enable access.\"\n  ]\n}"
+                  }
+                },
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "errors": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "example": "Business verification pending. Please ask an Account Owner or Administrator to complete the business verification to enable access."
                       }
                     }
                   }
