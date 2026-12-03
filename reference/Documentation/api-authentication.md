@@ -14,7 +14,7 @@ next:
 >
 > [https://support.coingate.com/hc/en-us/articles/4402498918546](https://support.coingate.com/hc/en-us/articles/4402498918546)
 
-Please note, that for "Test" (sandbox) mode you must generate separate API credentials on [https://sandbox.coingate.com.](https://sandbox.coingate.com.) API credentials generated on [https://coingate.com](https://coingate.com) will not work for "Test" (sandbox) mode.
+Please note, that for "Test" (sandbox) mode you must generate separate API credentials in the Sandbox dashboard. To open it, log in to your CoinGate dashboard ([https://account.coingate.com](https://account.coingate.com)) and use the Live/Sandbox switch in the sidebar. API credentials generated in the Live dashboard will not work for "Test" (sandbox) mode.
 
 Provide generated Token to **HTTP Authorization Header**.
 

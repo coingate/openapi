@@ -204,7 +204,7 @@
           "code-samples": [
             {
               "language": "curl",
-              "code": "curl --location --request GET 'https://sandbox.coingate.com/api/v2/ledger/accounts/01G0EM0RRVREB4WD5KDB6VJVPM' \\\n--header 'Authorization: Bearer YOUR_TOKEN_GOES_HERE'"
+              "code": "curl --location --request GET 'https://api-sandbox.coingate.com/api/v2/ledger/accounts/01G0EM0RRVREB4WD5KDB6VJVPM' \\\n--header 'Authorization: Bearer YOUR_TOKEN_GOES_HERE'"
             }
           ],
           "samples-languages": [
@@ -567,7 +567,7 @@
           "code-samples": [
             {
               "language": "curl",
-              "code": "curl --location --request GET 'https://sandbox.coingate.com/api/v2/ledger/transactions/01G0EM0RRVREB4WD5KDB6VJVPM' \\\n--header 'Authorization: Bearer YOUR_TOKEN_GOES_HERE'"
+              "code": "curl --location --request GET 'https://api-sandbox.coingate.com/api/v2/ledger/transactions/01G0EM0RRVREB4WD5KDB6VJVPM' \\\n--header 'Authorization: Bearer YOUR_TOKEN_GOES_HERE'"
             }
           ],
           "samples-languages": [

@@ -144,7 +144,7 @@ curl --request POST \
 You can review payment callbacks and your server response to callback in your account panel. Login to your account and locate API » Payment Callbacks.
 
 * Live: [https://account.coingate.com/merchant-tools/api-integrations?tab=callbacks](https://account.coingate.com/merchant-tools/api-integrations?tab=callbacks)
-* Sandbox: [https://dashboard-sandbox.coingate.com/account/apps/api-payment-callbacks](https://dashboard-sandbox.coingate.com/account/apps/api-payment-callbacks)
+* Sandbox: [https://account-sandbox.coingate.com/merchant-tools/api-integrations?tab=callbacks](https://account-sandbox.coingate.com/merchant-tools/api-integrations?tab=callbacks)
 
 ## Accepting Payment Callback
 
